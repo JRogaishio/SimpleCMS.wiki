@@ -1,7 +1,7 @@
 Pages contain all of your posts and information and are the cornerstone of any CMS. 
 
 ### Requirements:
-* A template setup and configured. If no template is configured the default example template will be used.
+* A template setup and configured. If no template is configured then a default example template will be used.
 
 ### Adding pages via FerretCMS:
 1. Login to FerretCMS administrator by visiting the admin.php page via www.yourwebsite.com/admin.php
