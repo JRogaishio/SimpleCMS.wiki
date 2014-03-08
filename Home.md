@@ -10,9 +10,10 @@ Please view the below pages for more detailed information on individual FerretCM
 5. [Templates](https://github.com/JRogaishio/ferretCMS/wiki/Templates)
 6. [Users](https://github.com/JRogaishio/ferretCMS/wiki/Users)
 7. [Sites](https://github.com/JRogaishio/ferretCMS/wiki/Sites)
-8. [Log](https://github.com/JRogaishio/ferretCMS/wiki/Log)
-9. [Updater](https://github.com/JRogaishio/ferretCMS/wiki/Updater)
-10. [Example Files](https://github.com/JRogaishio/ferretCMS/wiki/Examples)
+8. [Plugins](https://github.com/JRogaishio/ferretCMS/wiki/Plugins)
+9. [Log](https://github.com/JRogaishio/ferretCMS/wiki/Log)
+10. [Updater](https://github.com/JRogaishio/ferretCMS/wiki/Updater)
+11. [Example Files](https://github.com/JRogaishio/ferretCMS/wiki/Examples)
 
 What is FerretCMS?
 --------------
