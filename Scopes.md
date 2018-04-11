@@ -1,4 +1,4 @@
-FerretCMS makes use of a "scope" or global session array. This array contains information about the current request such as the page and template objects.
+SimpleCMS makes use of a "scope" or global session array. This array contains information about the current request such as the page and template objects.
 
 On your template index file, you can reference the scope with the following code:
 `$this->getScope('SCOPENAME')`
