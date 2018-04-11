@@ -3,8 +3,8 @@ Pages contain all of your posts and information and are the cornerstone of any C
 ### Requirements:
 * A template setup and configured. If no template is configured then a default example template will be used.
 
-### Adding pages via FerretCMS:
-1. Login to FerretCMS administrator by visiting the admin.php page via www.yourwebsite.com/admin.php
+### Adding pages via SimpleCMS:
+1. Login to SimpleCMS administrator by visiting the admin.php page via www.yourwebsite.com/admin.php
 2. On the left navigation, click "Page manager"
 3. Click on "Add a Page" to open the page management form
 4. Enter all necessary information (Check off the Is Homepage? box if this is your first page!)
