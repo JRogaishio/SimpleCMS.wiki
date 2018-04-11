@@ -1,6 +1,6 @@
-### Updating FerretCMS to the latest version
+### Updating SimpleCMS to the latest version
 
-To update FerretCMS to the latest GitHub "master" release, simply follow the below steps:
+To update SimpleCMS to the latest GitHub "master" release, simply follow the below steps:
 
 1. Log in to the administrator panel
 2. Click "Website Manager" on the left navigation bar
