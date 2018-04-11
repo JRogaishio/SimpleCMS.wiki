@@ -3,8 +3,8 @@ Posts contain all of your content for your pages. A page can have multiple posts
 ### Requirements:
 * A page setup and configured.
 
-### Adding pages via FerretCMS:
-1. Login to FerretCMS administrator by visiting the admin.php page via www.yourwebsite.com/admin.php
+### Adding pages via SimpleCMS:
+1. Login to SimpleCMS administrator by visiting the admin.php page via www.yourwebsite.com/admin.php
 2. On the left navigation, click "Page manager"
 3. Click on "Add a Page" to open the page management form
 4. Enter all necessary information (Check off the Is Homepage? box if this is your first page!)
